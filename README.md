@@ -3,10 +3,13 @@
 Split shared costs with friends, roommates, and travel companions. Flexible split types, multi-currency support, and clear settlement tracking keep everyone square.
 
 **Live:** [mathcat0000.github.io/expense-splitter](https://mathcat0000.github.io/expense-splitter/)
+**Current release:** [v1.0-frontend](https://github.com/MathCat0000/expense-splitter/releases/tag/v1.0-frontend)
 
 ![Guest dashboard of Expense Splitter](./screenshot.png)
 
-This is a frontend-only [Frontend Mentor Product Challenge](https://www.frontendmentor.io/challenges/expense-splitter). Balances, debts, and settlements are calculated in the browser and stored locally. There is no account, backend, or database. The live site is the GitHub Pages build of this repository.
+Expense Splitter is a versioned product. I chose it because one product has to carry the whole software engineering cycle: a written domain model, exact money arithmetic, application state, persistence, an interface people can use, tests, and a public release.
+
+[v1.0-frontend](https://github.com/MathCat0000/expense-splitter/releases/tag/v1.0-frontend) is the frontend. Balances, debts, and settlements are calculated in the browser and stored locally. The live site is the GitHub Pages build of this repository. The next version adds a backend, accounts, and shared state across devices.
 
 ## What it does
 
@@ -75,11 +78,11 @@ npm run build
 
 Guest data lives in `data/sample-groups.json`. No environment variables are required for the local demo. If the exchange-rate service is unavailable, the app uses `data/reference-rates.json` and says so. A pair with no cached or reference rate cannot be saved.
 
-## Scope
+## Versions
 
-Included: group management, flexible splits, multi-currency expenses, balances and settlements, categories and filters, recurring expenses, an activity feed, and the guest landing page.
+**v1.0-frontend** includes group management, flexible splits, multi-currency expenses, balances and settlements, categories and filters, recurring expenses, an activity feed, and the guest landing page.
 
-Not in this version: authentication, a remote database, multi-device sync, and export or reports.
+The next version adds authentication, a remote database, multi-device sync, and export or reports.
 
 ## License
 
