@@ -1,0 +1,64 @@
+# Challenge assignment files stay local. The domain documents below are part of the solution.
+spec/*
+!spec/domain-model.md
+!spec/mathematical-model.md
+!spec/behavior-catalog.md
+guidance/
+AGENTS.md
+CLAUDE.md
+README-template.md
+preview.jpg
+data/README.md
+
+# Private working notes (kept locally, not part of the public solution)
+LEARNING_GAPS.md
+LEARNING_MAP.md
+AUTONOMOUS_RECONSTRUCTION.md
+IMPLEMENTATION_LOG.md
+PROJECT_REFERENCE.md
+graphify-out/
+data/graphify-out/
+
+# Dependencies
+node_modules/
+.pnp/
+.pnp.js
+
+# Build
+dist/
+build/
+.next/
+out/
+.nuxt/
+.output/
+.svelte-kit/
+
+# Environment
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Debug
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Test
+coverage/
+
+# Misc
+*.tsbuildinfo
