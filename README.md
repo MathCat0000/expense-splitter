@@ -88,7 +88,7 @@ Guest data lives in `data/sample-groups.json`. No environment variables are requ
 
 **v1.0-frontend** includes group management, flexible splits, multi-currency expenses, balances and settlements, categories and filters, recurring expenses, an activity feed, and the guest landing page.
 
-The next version adds authentication, a remote database, multi-device sync, and export or reports.
+The proposed shared version uses Django and PostgreSQL. The [architecture roadmap for external review](spec/architecture-roadmap.md) sets out each milestone, its design questions, and the evidence needed to move forward.
 
 ## License
 
